@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Liebs Mami</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #ffffff;
+      color: #000000;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.6;
+      font-size: 18px;
+    }
+    h1 {
+      text-align: center;
+      font-weight: normal;
+      margin-bottom: 40px;
+    }
+    .link {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #ccc;
+      text-align: center;
+      font-size: 20px;
+    }
+    a {
+      color: #000;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>liebs mami</h1>
+
+    <p>
+      es esch also so wit. du hesch jetzt s stolze alter vo 60gi erreicht. onglaublech was i dene johr alles för erläbniss zäme chond ond wie vell läbensstatione hesch chöne dorlaufe. eusi fotis gäbe ja nome e chline ihblick druf.<br><br>
+
+      bi dere glägeheit eschs wohl a de zit, dass mer der entlich mal danke säge.<br><br>
+
+      mer wösse mer si warschinlech ned emmer die eifachste chind gsi. mer si secher oft undankbar gsi ond hend z wenig wertgschätzt was du alles för eus gmacht hesch. mer hend secher oft ome gjammeret ond ometäublet wenn mer neume häne hend müesse (ech zom bispel zom skifahre).<br><br>
+
+      danke mami dass du eus i all dene johr usghalte hesch. öbwohl mer mängisch no so domm da hend. danke dass du emmer för eus da gsi besch för en guete roht ond falls mer mal en tröschgendi schultere brucht hend. e has gfühl du findsch eifach emmer die richtige wort ond niemer cha mi so guet beruhige wie du. danke för all die medikament wo du eus verabreicht hesch wenn mer mal chrank gsi si. ohni dech hätti emmer no kei ahnig wasi bruche wenni mal chli de schnuderi ha. danke för alles nache ruhme ond putze was du emmer för eus gmacht hesch. e weiss du muesch das emmerno gnueg oft mache. danke dass du eus sones schöns ond sechers umfäld gäh hesch zom ufwachse. de marius ond ech si zwar beidi vell onterwägs aber mer chöme beidi emmerweder gärn hei. ond es fühlt sech nach wie vor nome dehei wörkli nach dehei ah. danke dass du eus emmer so vell vertraue entgäge brocht hesch. mer hend ja eigentlech emmer döffe mache was mer hend wele ond hend so sälber chöne eusi erfahrige mache. danke för alli kämpf wo du för eus gfochte hesch, au wenn mer si velech gar ned med becho hend.<br><br>
+
+      du gsehsch du hesch als mami definitiv em super guete job gmacht (au wenn bem marius halt no chli hesch müesse üebe:) ). ond mer wörde ufjede fall ned welle wächsle. well mer ja scho s beste mami hend.<br><br>
+
+      danke för alles!<br><br>
+
+      de marius het leider ke ziit gha zum sones kitschigs textli schriebe, aber er het es doodle igrichtet. due doch das usfülle (idealerwiis mitem dädi zäme) und denn möchemer eus es schöns wuchenend.
+    </p>
+
+    <div class="link">
+      👉 <a href="https://xoyondo.com/dp/nqs6vi6tdmqb7vh" target="_blank">
+        Zur Umfrage
+      </a>
+    </div>
+  </div>
+</body>
+</html>
